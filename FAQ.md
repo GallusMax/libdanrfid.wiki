@@ -23,10 +23,9 @@ A small commandline tool for block layout generation will follow soon.
 
 ### Show me an example
 
-`
-DDMData mytag = new DDMData(); // a blank tag, already inititalized with the hardcoded ISIL (change the source..)
-mytag.setBarcode("12345"); // add the item code
-mytag.toString(); // use this hex string for interaction with the tag - the CRC is updated already
-mytag.Barcode(); // reads the item code
-`
+`DDMData mytag = new DDMData(); // a blank tag, already inititalized with the hardcoded ISIL (change the source..)`
+`mytag.setBarcode("12345"); // add the item code`
+`mytag.toString(); // use this hex string for interaction with the tag - the CRC is updated already`
+`mytag.Barcode(); // reads the item code`
+
 Find some more ideas in the test cases below src/test/java!
