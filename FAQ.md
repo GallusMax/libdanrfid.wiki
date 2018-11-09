@@ -12,10 +12,21 @@ There are libraries using a tag coding which only has the barcode. DM11 is such 
 
 ### Where's the code?
 
-Well - there are two classes visible up to now. One dealing with the payload itself and another implementing the CRC, which is essential for discriminating between valid tags and other payload.
+The main work is done by DDMData and DM11Data, which offer the methods for creation, reading, testing and manipulating the userdata portion on a Tag.
+A CRC helper class creates/checks the checksum.
 
 Another class DDMFindings inspects the payload in order to find design issues on tags "in the wild". Different vendors produce - slightly - different tags, while all pretend to implement the Danish Data Model. The differences will prevent a seamless cross-reading experience which will be necessary, if RFID shall ever play a role in InterLibrary Loan.
 
 Meanwhile there is an Android App called RFID Validator analyzing given tags.
 
 A small commandline tool for block layout generation will follow soon.
+
+### Show me an example
+
+`
+DDMData mytag = new DDMData(); // a blank tag, already inititalized with the hardcoded ISIL (change the source..)
+mytag.setBarcode("12345"); // add the item code
+mytag.toString(); // use this hex string for interaction with the tag - the CRC is updated already
+mytag.Barcode(); // reads the item code
+`
+Find some more ideas in the test cases below src/test/java!
