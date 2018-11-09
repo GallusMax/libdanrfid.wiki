@@ -30,3 +30,6 @@ http://open-nfc.org/wp/editions/android/
 
 ### Focus on CRC
 
+### bibliotheca
+https://es.scribd.com/.../Sgm-11-0-0-14-Installation-Guide-USL 
+
